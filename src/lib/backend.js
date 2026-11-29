@@ -60,7 +60,7 @@ export async function signIn(email, password) {
 
 export async function resetPassword(email) {
   if (!supabase) throw new Error('En mode démo, le mot de passe ne peut pas être réinitialisé.');
-  const { error } = await supabase.auth.resetPasswordForEmail(email.trim().toLowerCase(), { redirectTo: window.location.origin });
+  const { error } = await supabase.auth.resetPasswordForEmail(email.trim().toLowerCase(), { redirectTo: window.location.origin + window.location.pathname });
   if (error) throw new Error(translateAuthError(error.message));
 }
 
