@@ -1,4 +1,6 @@
-# MassLab — coach sportif personnalisé
+# SNFit — coach sportif personnalisé
+
+Site en ligne : https://snfit.github.io
 
 Application web (React + Vite + Tailwind) :
 

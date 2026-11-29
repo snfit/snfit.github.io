@@ -63,7 +63,7 @@ function Shell() {
         <div className="mx-auto flex h-16 max-w-6xl items-center gap-4 px-4">
           <button onClick={() => go('home')} className="flex shrink-0 items-center gap-2.5" aria-label="Accueil">
             <span className="grid h-9 w-9 place-items-center rounded-xl bg-lime-400 text-black"><Dumbbell className="h-5 w-5" /></span>
-            <span className="font-display text-xl font-bold uppercase tracking-wide">Mass<span className="text-lime-400">Lab</span></span>
+            <span className="font-display text-xl font-bold uppercase tracking-wide">SN<span className="text-lime-400">Fit</span></span>
           </button>
           <nav className="mx-auto hidden items-center gap-1 lg:flex" aria-label="Navigation principale">
             {TABS.map((t) => (

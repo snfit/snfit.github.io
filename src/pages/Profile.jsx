@@ -17,7 +17,7 @@ export default function Profile({ go }) {
   function exportData() {
     const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
     const a = document.createElement('a');
-    a.href = URL.createObjectURL(blob); a.download = `masslab-${todayISO()}.json`;
+    a.href = URL.createObjectURL(blob); a.download = `snfit-${todayISO()}.json`;
     document.body.appendChild(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   }

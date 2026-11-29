@@ -72,7 +72,7 @@ export default function Onboarding({ edit = false, onDone }) {
       <div className="mx-auto max-w-xl">
         {!edit && (
           <div className="mb-6">
-            <span className="font-display text-2xl font-bold uppercase">Mass<span className="text-lime-400">Lab</span></span>
+            <span className="font-display text-2xl font-bold uppercase">SN<span className="text-lime-400">Fit</span></span>
             <p className="text-sm text-gray-400">Bienvenue {p.name || user.name} ! Quelques questions pour créer ton programme.</p>
           </div>
         )}

@@ -41,7 +41,7 @@ export default function AuthPage() {
       <section className="relative hidden overflow-hidden bg-gradient-to-br from-lime-400/20 via-gray-950 to-orange-500/10 p-12 lg:flex lg:flex-col lg:justify-between">
         <div className="flex items-center gap-2.5">
           <span className="grid h-10 w-10 place-items-center rounded-xl bg-lime-400 text-black"><Dumbbell className="h-5 w-5" /></span>
-          <span className="font-display text-2xl font-bold uppercase">Mass<span className="text-lime-400">Lab</span></span>
+          <span className="font-display text-2xl font-bold uppercase">SN<span className="text-lime-400">Fit</span></span>
         </div>
         <div>
           <h1 className="font-display text-6xl font-bold uppercase leading-[.95]">Ton objectif.<br /><span className="text-lime-400">Ton programme.</span></h1>
@@ -59,7 +59,7 @@ export default function AuthPage() {
       <section className="flex items-center justify-center p-4 sm:p-8">
         <div className="w-full max-w-sm">
           <div className="mb-8 lg:hidden">
-            <span className="font-display text-3xl font-bold uppercase">Mass<span className="text-lime-400">Lab</span></span>
+            <span className="font-display text-3xl font-bold uppercase">SN<span className="text-lime-400">Fit</span></span>
             <p className="mt-1 text-sm text-gray-400">Programme sportif personnalisé + calories + scan de repas.</p>
           </div>
           <h2 className="font-display text-3xl font-bold uppercase">
